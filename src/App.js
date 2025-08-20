@@ -1,23 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
+import './App.scss';
+
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <div className='qr'>
+     <img src={"https://img.freepik.com/vetores-premium/icone-de-codigo-qr-ilustracao-vetorial-de-codigo-qr-simples-escaneamento-de-codigo-de-barras-desenho-abstrato-isolado_1231005-410.jpg?w=1380"} alt="foto" />
+     </div>
+     <h1>Hello world</h1>
+     <img src={"https://i.pinimg.com/736x/73/d7/a0/73d7a0437b6e7f10f69a7291b5a530f8.jpg"} />
     </div>
   );
 }
